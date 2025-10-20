@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cyber-style portfolio showcasing selected projects" />
+  <title>My Portfolio</title>
+  <link href="style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">⚡ MyPortfolio</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h1>Building the Future, One Line at a Time</h1>
+      <button id="scroll-btn">View My Work ↓</button>
+    </section>
+
+    <section id="about">
+  <h2>About Me</h2>
+  <div class="about-content">
+    <img src="https://via.placeholder.com/200x200?text=My+Photo" alt="My Photo" class="about-photo">
+    <div class="about-text">
+      <p>
+        Hi, I’m <strong>Takudzwa Mbano</strong> — a passionate software developer based in 
+        <strong>Bulawayo, Zimbabwe</strong>. I love solving real-world problems through
+        creative code and futuristic design. My focus areas include AI,ML
+        Java applications, and UI/UX-driven software.
+      </p>
+      <p>
+        When I’m not coding, I enjoy exploring AI tech, tinkering with microcontrollers,
+        and designing clean, functional interfaces.
+      </p>
+      <p><strong>BULAWAYO:</strong> 123 Innovation Drive, Harare, Zimbabwe</p>
+      <p><strong>takudzwambano918@gmail.com:</strong> <a href="takudzwambano918@gmail.com"></a></p>
+    </div>
+  </div>
+</section>
+
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div id="project-list" class="grid"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Let's connect! <a href="mailto:youremail@example.com">takudzwambano918@gmail.com</a></p>
+      <div class="socials">
+        <a href="#">GitHub</a> |
+        <a href="#">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="project-modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-modal" aria-label="Close modal">&times;</button>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 MyPortfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
